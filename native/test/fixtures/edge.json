@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "grades": [
+    { "name": "高等数学（A）1", "credit": 6, "score": 88 },
+    { "name": "大学英语", "credit": 4, "score": "91" },
+    { "name": "创新创业", "credit": 2, "score": "优秀" },
+    { "name": "军事理论（免修）", "credit": 1, "score": "免修" },
+    { "name": "形势与政策", "credit": 1 },
+    { "name": "大学物理", "credit": 3, "score": 59 },
+    { "name": "程序设计基础", "credit": 2, "score": 100 },
+    { "name": "体育", "credit": 1, "score": 120 }
+  ]
+}

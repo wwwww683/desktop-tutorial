@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 新大红：新疆大学官方标准色 R150 G30 B25，取自 1940 年红楼外墙红砖。 -->
+    <color name="xju_red">#961E19</color>
+    <color name="xju_red_dark">#6C1210</color>
+    <color name="xju_red_light">#C0453F</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <!-- 与网页背景（CSS 变量 bg，#F2F2F7）一致，状态栏与导航栏跟页面无缝衔接 -->
+    <color name="page_background">#FFF2F2F7</color>
+    <color name="chrome_light">#FFF2F2F7</color>
+    <color name="toolbar_text">#FFFFFFFF</color>
+</resources>

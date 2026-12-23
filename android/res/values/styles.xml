@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- No action bar: the WebView owns the whole window, status/navigation bars use the page paper colour. -->
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/xju_red</item>
+        <item name="android:colorPrimaryDark">@color/xju_red_dark</item>
+        <item name="android:colorAccent">@color/xju_red_light</item>
+        <item name="android:statusBarColor">@color/chrome_light</item>
+        <item name="android:navigationBarColor">@color/chrome_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/page_background</item>
+    </style>
+
+    <style name="ToolbarButton" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:textColor">@color/toolbar_text</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+    </style>
+</resources>

@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "grades": [
+    { "name": "高等数学（A）1", "credit": 6, "score": 88 },
+    { "name": "大学英语", "credit": 4, "score": "91" },
+    { "name": "无机化学", "credit": 3, "score": 84 },
+    { "name": "体育", "credit": 1, "score": 92 },
+    { "name": "中国近现代史纲要", "credit": 2, "score": "优秀" }
+  ],
+  "courses": [
+    { "name": "高等数学（A）1", "day": 1, "start": 1, "end": 3 },
+    { "name": "大学英语", "day": 1, "start": 2, "end": 4 },
+    { "name": "无机化学", "day": 2, "start": 1, "end": 2 }
+  ]
+}

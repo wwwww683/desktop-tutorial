@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">新大课表</string>
+    <string name="jwxt_title">新疆大学教务系统</string>
+    <string name="jwxt_loading">正在加载教务系统…</string>
+    <string name="jwxt_hint">进入 教学安排 → 学生个人课表，或 课程考试 → 考试安排表，等表格出现后再点「抓取本页」</string>
+    <string name="webvpn_entry">校外入口</string>
+    <string name="webvpn_loading">正在打开校外 WebVPN…</string>
+    <string name="capture_page">抓取本页</string>
+    <string name="find_timetable">页面入口</string>
+    <string name="capture_page_working">抓取中…</string>
+    <string name="capture_empty">当前页面为空，无法抓取（请先登录并进入课表页）</string>
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="ssl_title">证书校验未通过</string>
+    <string name="ssl_message">学校教务系统使用了部分安卓系统不信任的 WoTrus 证书，所以页面可能一片空白。\n\n错误：%1$s\n地址：%2$s\n\n只有在你信任当前网络（校园网、家庭 Wi-Fi）时才继续；公共 Wi-Fi 下请点取消。</string>
+    <string name="ssl_continue">仍然继续</string>
+    <string name="ssl_cancel">取消</string>
+    <string name="load_error_title">教务系统没加载出来</string>
+    <string name="load_error_message">错误：%1$s\n地址：%2$s\n\n常见原因：\n• 校外网络需要先连学校 WebVPN（点顶部「校外入口」）\n• 校园网认证已过期\n• 教务系统暂时无法访问\n\n可以重试，或复制地址到系统浏览器打开。</string>
+    <string name="retry">重试</string>
+    <string name="open_in_browser">用浏览器打开</string>
+    <string name="close">关闭</string>
+</resources>
